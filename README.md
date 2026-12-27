@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="aset/logo.png" width="120" alt="Logo Bromin">
+<img src="bromin.ico" width="120" alt="Logo Bromin">
 
 # $\color{#2E8B57}{\textsf{Bromin}}$
 
@@ -24,7 +24,7 @@ Bromin dibuat buat yang sering buka localhost tapi malas buka browser besar. Isi
 
 | Browser | RAM |
 |---|---|
-| Bromin | sekitar 82 MB |
+| Bromin | sekitar 90 MB |
 | Google Chrome | 193,4 MB |
 
 Di laptop yang dipakai buat tes, Bromin lebih hemat sekitar 57%. Ini cuma sekali ukur, dan halaman serta jumlah tab Chrome waktu diukur tidak dicatat, jadi di komputer lain hasilnya bisa beda.
@@ -33,9 +33,9 @@ Di laptop yang dipakai buat tes, Bromin lebih hemat sekitar 57%. Ini cuma sekali
 
 ## $\color{#C0392B}{\textsf{Cara pakai}}$
 
-1. Jalankan `installer/Bromin-Setup.exe`. Kalau muncul peringatan biru, klik **More info** lalu **Run anyway**.
-2. Nyalakan Apache dan MySQL di XAMPP.
-3. Buka Bromin. Kalau port bukan 80, ketik misalnya `localhost:8080/phpmyadmin`.
+1. klik realeses terbaru untuk mendownload file bromin-setup.exenya,
+2. lalu install seperti aplikasi dekstop biasa, Kalau muncul peringatan biru, klik **More info** lalu **Run anyway**.
+3. Tunggu proses selesai sebelum akhirnya bisa di pakai.
 
 
 Butuh Microsoft Edge WebView2 Runtime, biasanya sudah ada di Windows 10/11.
