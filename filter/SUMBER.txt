@@ -1,0 +1,2 @@
+Daftar filter: EasyList dan EasyPrivacy (https://easylist.to) serta uAssets (https://github.com/uBlockOrigin/uAssets).
+Masing-masing tunduk pada lisensi pembuatnya (GPLv3 / CC BY-SA).
